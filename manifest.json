@@ -1,0 +1,14 @@
+{
+  "name": "MADHU ATM MILK – Milk Billing",
+  "short_name": "MADHU MILK",
+  "description": "Milk billing and customer management system",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f8fd",
+  "theme_color": "#1266d5",
+  "icons": [
+    {"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
